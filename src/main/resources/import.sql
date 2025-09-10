@@ -1,0 +1,10 @@
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Ana Beatriz Santos','12345678901',8500.00,'1990-03-12',1);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Marcos Vinicius Lopes','98765432100',4200.50,'1988-11-25',0);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Carolina Almeida','11122233344',10200.00,'1985-07-04',2);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Pedro Henrique Souza','55566677788',3600.00,'1999-09-19',0);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Fernanda Costa','99988877766',5900.75,'1994-01-08',1);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Rafael Martins','22233344455',7300.00,'1987-05-30',3);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Juliana Ramos','33344455566',9100.90,'1992-12-02',2);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Gustavo Ferreira','44455566677',3100.00,'2000-06-21',0);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Marcela Andrade','77788899900',6700.20,'1996-08-14',1);
+INSERT INTO clients (name, cpf, income, birth_date, children) VALUES ('Rodrigo Pacheco','66677788899',12000.00,'1983-04-27',2);
