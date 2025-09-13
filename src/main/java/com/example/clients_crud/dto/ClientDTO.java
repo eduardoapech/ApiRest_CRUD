@@ -3,8 +3,10 @@ package com.example.clients_crud.dto;
 import java.time.LocalDate;
 
 import com.example.clients_crud.entities.Client;
+import com.fasterxml.jackson.annotation.JsonFormat;
 
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.PastOrPresent;
 
 public class ClientDTO {
 
@@ -14,11 +16,14 @@ public class ClientDTO {
   private String name;
   private String cpf;
   private Double income;
+
+  @PastOrPresent(message = "A data de Nascimento não pode ser futura")
+  @JsonFormat(pattern = "yyyy-MM-dd")
   private LocalDate birthDate;
+
   private Integer children;
 
   public ClientDTO() {
-
   }
 
   public ClientDTO(Long id, @NotBlank(message = "Nome não pode ser vazio") String name, String cpf, Double income,
@@ -62,6 +67,30 @@ public class ClientDTO {
 
   public Integer getChildren() {
     return children;
+  }
+
+  public void setId(Long id) {
+    this.id = id;
+  }
+
+  public void setName(String name) {
+    this.name = name;
+  }
+
+  public void setCpf(String cpf) {
+    this.cpf = cpf;
+  }
+
+  public void setIncome(Double income) {
+    this.income = income;
+  }
+
+  public void setBirthDate(LocalDate birthDate) {
+    this.birthDate = birthDate;
+  }
+
+  public void setChildren(Integer children) {
+    this.children = children;
   }
 
 }
